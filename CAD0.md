@@ -38,6 +38,21 @@ mesa-common-dev libglu1-mesa-dev libncurses-dev gcc -y
 Si el proceso se realizó correctamente, se obtiene el siguiente LayOut al ejecutar el comando "magic":
 ![image](https://user-images.githubusercontent.com/103867829/217714837-4e5fd52d-ab30-4232-a994-fb772117518a.png)
 
+Posteriormente creamos una carpeta en la dirección inicial de instalación con el nombre "cad"
+
+$> mkdir cad
+$> cd cad
+$> pwd (utilizaremos esta dirección para reemplazar en los siguientes comandos)
+
+Ejecutamos en este directorio los siguientes comandos:
+
+$> git clone https://github.com/RTimothyEdwards/open_pdks
+$> cd open_pdks
+$> sudo ./configure --enable-sky130-pdk=/home/user/X/skywater-pdk/libraries
+--with-sky130-local-path=/home/user/X/cad   (reemplazamos los paths en función de los obtenidos con pwd en la carpeta cad)
+$> sudo make -j$(nproc)
+$> sudo make install
+Los últimos dos comando pueden tomar algo de tiempo y consumir una cantidad considerable de recursos
 
 **XScheme**
 En el la dirección inicial de instalación ejecutamos los siguientes comandos:
