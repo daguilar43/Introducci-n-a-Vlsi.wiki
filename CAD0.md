@@ -84,6 +84,7 @@ $> sudo make install
 Los últimos dos comando pueden tomar algo de tiempo y consumir una cantidad considerable de recursos
 
 **XScheme**
+
 En el la dirección inicial de instalación ejecutamos los siguientes comandos:
 
 $> wget http://repo.hu/projects/xschem/releases/xschem-3.0.0.tar.gz
@@ -113,6 +114,7 @@ $>cd /usr/local/share/xschem
 $>cp xschemrc /home/diegoa/.xschem (cambiar "diegoa" por el nombre de usuario del sistema)
 
 **NGSPICE**
+
 Volvemos nuevamente al directorio inicial de instalación:
 
 $> cd sky130
@@ -151,6 +153,7 @@ Realizamos la prueba de funcioamiento utilizando los siguientes comandos:
 
 
 **Netgen**
+
 De manera análoga a ngspice corremos los siguientes comandos en la dirección inicial de instalación:
 
 $>git clone https://github.com/RTimothyEdwards/netgen
