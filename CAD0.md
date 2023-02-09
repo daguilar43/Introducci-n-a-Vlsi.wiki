@@ -9,7 +9,9 @@ Siguiendo el tutorial para la instalación de herramientas brindado por la UIS, 
 
 *2. Clonado de directorio Github:
 Se ejecutaron los siguientes comandos para actualizar los submódulos del proyecto:
+
 $> git clone https://github.com/google/skywater-pdk
+
 $> cd skywater-pdk
 $> git submodule init libraries/*/latest
 $> git submodule update
