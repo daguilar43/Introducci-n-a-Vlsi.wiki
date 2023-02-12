@@ -83,6 +83,39 @@ $> sudo make install
 
 Los últimos dos comando pueden tomar algo de tiempo y consumir una cantidad considerable de recursos
 
+Ahora agregamos los bloques de Skywater a Magic. Para esto creamos una nueva carpeta en el directorio de la dirección inicial de instalación:
+
+$>mkdir mag
+
+Ahora nos paramos en la dirección :
+
+$>cd /../..//usr/local/share/pdk/sky130A/libs.tech/magic/
+
+Y copiamos el archivo sky130A.magicrc en la carpeta "mag" que creamos anteriormente
+
+$>cp sky130A.magicrc /home/diegoa/mag (reemplazar por la dirección de la carpeta mag en el equipo)
+
+Posteriormente cambiamos el nombre de este archivo por "magicrc" (es de anotar que debe borrarse también la extesión del archivo)
+
+
+finalmente creamos el atajo para la ejecución del magic.
+
+$> gedit .bashrc
+
+en este archivo agregamos la siguiente linea 
+
+alias magic_design="magic -rcfile /home/diegoa/mag/magicrc" (debe editarse el path y adecuarlo al de la carpeta mag en el equipo propio)
+
+finalmente guardamos el contenido
+
+$> source .bashrc
+
+abrimos ahora el programa y comprobamos tener las pestañas "device 1" y "device 2"
+
+$> magic_design
+
+![image](https://user-images.githubusercontent.com/103867829/217953644-1a5d2491-b2a7-46ef-b190-d875732f4f9c.png)
+
 **XScheme**
 
 En el la dirección inicial de instalación ejecutamos los siguientes comandos:
