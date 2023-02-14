@@ -136,9 +136,14 @@ $> sudo make install
 
 $> xschem
 
+
+copiamos el archivo xschemrc de /usr/local/share/pdk/sky130A/libs.tech/xschem
+en la carpeta ./xschem
+
 Si todo fue instalado correctamente obtenemos el siguiente Layout
 
-![image](https://user-images.githubusercontent.com/103867829/217715631-25d10222-6bc2-4817-aa40-9b620982004c.png)
+![image](https://user-images.githubusercontent.com/103867829/218867249-09926650-729a-4d9c-98f7-928be2813e83.png)
+
 
 Introducimos ahora las librerias de Sky130 en Xscheme copiando el archivo "xschemerc" en la carpeta /usr/local/share/xscheme en la carpeta oculta /home/.xscheme
 
