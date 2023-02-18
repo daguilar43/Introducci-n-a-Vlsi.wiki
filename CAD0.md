@@ -1,3 +1,7 @@
+Para la instalación de estas herramientas se utilizó Linux Mint 20.3 de forma nativa.
+
+Además, la instalación se realizó al interior de la carpeta "Sky130" erroneamente,esta debería llamarse "CAD0"
+
 Instalación Sky130:
 
 Siguiendo el tutorial para la instalación de herramientas brindado por la UIS, se instalan los siguientes programas:
@@ -150,6 +154,9 @@ Introducimos ahora las librerias de Sky130 en Xscheme copiando el archivo "xsche
 $>cd /usr/local/share/xschem
 
 $>cp xschemrc /home/diegoa/.xschem (cambiar "diegoa" por el nombre de usuario del sistema)
+
+![image](https://user-images.githubusercontent.com/103867829/219903827-6014b261-6d13-4ad3-ae9d-16f3db3701aa.png)
+
 
 **NGSPICE**
 
