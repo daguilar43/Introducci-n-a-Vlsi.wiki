@@ -24,9 +24,9 @@ $> git submodule update
 
 **Este comando toma un tiempo considerable debido a la descarga de los submódulos necesarios**
 
-$> make -j$(nproc)
+$> make -j"$"(nproc)
 
-$> make timing -j$(nproc)
+$> make timing -j"$"(nproc)
 
 * 3. Se instalan las dependencias volviendo al directorio inicial de clonado:
 
