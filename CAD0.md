@@ -192,6 +192,8 @@ En caso de obtener un error en la ejecución de este comando correr el siguiente
 
 $>sudo apt-get install libxaw7-dev
 
+
+$>sudo make install
 Realizamos la prueba de funcioamiento utilizando los siguientes comandos:
 ![image](https://user-images.githubusercontent.com/103867829/217721202-01f825fe-21d5-4117-9322-3ea38805a6ef.png)
 
